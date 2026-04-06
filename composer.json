@@ -1,0 +1,33 @@
+{
+    "name": "facundo84/auditloggerapi",
+    "description": "Librería PHP para loguear eventos en audit_db con batch y cron.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "audit",
+        "logger",
+        "logs",
+        "mysql",
+        "queue",
+        "audit-trail"
+    ],
+    "autoload": {
+        "psr-4": {
+            "AuditLoggerAPI\\": "src/"
+        }
+    },
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/facundo84/ToolkitAPILibrary.git"
+        }
+    ],
+    "require": {
+        "php": ">=8.1",
+        "firebase/php-jwt": "^7.0",
+        "vlucas/phpdotenv": "^5.5",
+        "facundo84/toolkit-api-library": "dev-main"
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
