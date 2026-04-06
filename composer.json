@@ -1,5 +1,5 @@
 {
-    "name": "facundo84/auditloggerapi",
+    "name": "facundo84/audit-logger-api",
     "description": "Librería PHP para loguear eventos en audit_db con batch y cron.",
     "type": "library",
     "license": "MIT",
